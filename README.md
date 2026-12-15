@@ -43,7 +43,6 @@ human intent or a complete independent audit.
 - [Product overview and typical workflows](docs/OVERVIEW.md)
 - [Detailed feature catalogue](docs/FEATURES.md)
 - [User guide](docs/USER_GUIDE.md)
-- [Frequently asked questions](docs/FAQ.md)
 - [Recent release notes](docs/RELEASE_NOTES.md)
 - [Recorded release history back to 1.0.0](docs/RELEASE_HISTORY.md)
 
