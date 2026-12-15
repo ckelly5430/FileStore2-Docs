@@ -1,6 +1,6 @@
 # Release notes
 
-[Documentation home](../README.md)
+[Documentation home](../README.md) · [Full recorded history back to 1.0.0](RELEASE_HISTORY.md)
 
 Documentation snapshot: **15 December 2026**. These notes summarise delivered product
 capabilities through **1.7.123**, without exposing internal deployment records. Availability
@@ -55,10 +55,42 @@ live acceptance, a performance guarantee or a software distribution.
   security, sender and protected credential settings in System Admin.
 - More specific password-validation audit categories without storing password values.
 
+## 1.7.112 — 7 December 2026
+
+- Original-preserving HEIC/HEIF previews in supported modal/open/View Queue workflows.
+
+## 1.7.111 — 4 December 2026
+
+- Bounded administrator alerts for unmatched authentication/reset requests.
+- Invitation acceptance after completed sign-in, without reviving expired tokens.
+
+## 1.7.110 — 4 December 2026
+
+- Safe PDF conversion conflicts using numbered copies or cancellation.
+
+## 1.7.109 — 4 December 2026
+
+- Recursive folder and multiple-recipient View Queue assignment with optional email summaries.
+
+## 1.7.108 — 3 December 2026
+
+- Missing-extension guidance, extension preservation and sanitisation/no-replace audit safeguards.
+
+## 1.7.107–1.7.106 — 2 December 2026
+
+- Upload filename cleaning/failure audit, scoped dashboard/report improvements and per-account
+  MFA enforcement. Sync metadata foundation remains non-operational and disabled.
+
+## 1.7.105–1.7.102 — 24–25 November 2026
+
+- Anonymous administrator contact, organisation change notifications, role-filtered Help
+  search, explicit folder/subtree grants and searchable user selection/Locations aliases.
+
 ## Earlier capabilities
 
-Earlier releases introduced organisation and folder grants, Restricted Folders, MFA,
-version/recovery workflows, View Queue, filename guidance and original-preserving HEIC
-previews. See the [overview](OVERVIEW.md) and [user guide](USER_GUIDE.md).
+The [full recorded release history](RELEASE_HISTORY.md) covers earlier 1.7 releases,
+September document-management releases and the earlier security/account foundations
+back to 1.0.0. It distinguishes deployed changes, candidate records and undated milestones.
+See also the [overview](OVERVIEW.md) and [feature catalogue](FEATURES.md).
 
 Planned, experimental and locally prepared changes are not listed here as delivered.

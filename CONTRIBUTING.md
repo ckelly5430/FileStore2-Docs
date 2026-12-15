@@ -15,5 +15,10 @@ Keep contributions suitable for public viewing:
 - Do not describe a successful build as proof of compliance, capacity or live acceptance.
 
 Report sensitive account/security concerns privately to your deployment administrator,
-not in public issues. New pages should contain documentation only and must be reviewed
+not in public issues. Verify security and audit claims against the implemented, delivered behaviour. Do not
+claim immutable logs, guaranteed evidence completeness, automatic retention, universal
+encryption or regulatory certification without the appropriate evidence. Historical
+release notes must distinguish delivered changes from candidate/undated records.
+
+New pages should contain documentation only and must be reviewed
 before publication. A contribution here does not grant access to private repositories.

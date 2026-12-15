@@ -96,3 +96,33 @@ report.
 
 Keep reports suitable for that shared audience. Send confidential documents, credentials,
 personal data and sensitive security concerns privately to your administrator instead.
+
+## Search, saved options and item history
+
+Use the location/type/matching options appropriate to your search. Indexed results and
+thorough supported folder traversal can differ; use the available continuation/thorough
+controls rather than assuming a missing result means the item never existed. Access
+checks still filter every permitted result.
+
+Saved searches retain options, not a privileged result set. Recent/Pinned items and
+Locations are shortcuts; changed access can make them unavailable. A permitted cleanup
+review removes only your eligible shortcuts and does not delete original documents.
+
+Version History and Item activity answer different questions. Version History concerns
+provider document versions and permitted restore/download; Item activity shows a bounded
+application document-event subset. The full Security Audit is an administrative facility.
+
+## Office collaboration and safe changes
+
+Supported Microsoft Office launch requires current FileStore2 document access plus an
+eligible linked Microsoft identity/licence and provider sharing setup. Sharing a Microsoft
+identity does not merge FileStore2 accounts or permissions. A queued review or a thumbnail
+is not editing permission.
+
+Use the available move/copy destination picker, drag/drop or internal clipboard only for
+permitted destinations. Bulk Rename offers a preview and supported transformation options;
+review the complete names/extensions and conflicts before applying changes.
+
+For a comprehensive description, see the [feature catalogue](FEATURES.md). For security
+questions see [document protection](DOCUMENT_ACCESS_AND_PROTECTION.md) and the
+[auditing guide](SECURITY_AUDITING.md).
