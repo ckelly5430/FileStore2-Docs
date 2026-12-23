@@ -15,13 +15,15 @@ current guides: later changes can supersede an earlier policy or workflow.
 
 ## Current release checkpoint — 23 December 2026
 
-The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
-ordinary folder/file access and the corrected folder badge/organisation-root colours.
-**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
-a deletion parent-check correction and item-specific No Delete with an upper-right badge.
-No Delete requires its new database migration and completion of the release gates.
-See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
-A version number or documentation date does not establish general performance acceptance.
+The deployed baseline is **1.7.156**. The owner confirmed login/MFA, ordinary
+access, 80 px/toolbar controls, folder Lock, No Delete badges and blocked mutations.
+The enabled mutation controls and misleading move completion require **1.7.157**,
+a candidate that disables protected/mixed-selection Delete, Move and Cut and rejects
+redirected or unconfirmed mutation results. Copy/Rename and server checks remain intact.
+No new migration is required. Candidate deployment/browser acceptance remain pending.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md). No broad performance
+or recovery acceptance is implied.
+
 
 ## December 2026
 

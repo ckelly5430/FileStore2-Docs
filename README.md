@@ -58,9 +58,9 @@ human intent or a complete independent audit.
 
 ## Using this documentation
 
-Reviewed **23 December 2026**, describing delivered capabilities through **1.7.155**.
-The combined **1.7.156 candidate is not deployed**; its No Delete policy, badge, folder Lock
-and 80 px toolbar changes are documented separately from the live baseline.
+Reviewed **23 December 2026**, describing delivered capabilities through **1.7.156**.
+**1.7.157 is not deployed**: it corrects protected-selection actions and false move
+completion. The deployed server already blocks No Delete mutations; acceptance remains scoped.
 Features depend on the deployed version, account permissions, provider support and
 administrator configuration. Optional capabilities are not enabled simply because
 they appear in the documentation. Deployment-specific security and recovery evidence

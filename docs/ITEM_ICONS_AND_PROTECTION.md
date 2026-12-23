@@ -3,7 +3,9 @@
 [Documentation home](../README.md) · [User guide](USER_GUIDE.md) · [Security overview](SECURITY_OVERVIEW.md)
 
 Folder colours and lower badges below are delivered in 1.7.155. No Delete, its
-upper-right badge, the 80 px minimum, toolbar move and folder Lock are pending 1.7.156.
+upper-right badge, the 80 px minimum, toolbar move and folder Lock shipped in 1.7.156.
+Candidate 1.7.157 disables Delete/Move/Cut for protected or mixed selections, prevents
+protected drag/drop, and fixes false move completion. Server enforcement is unchanged.
 
 ## Icon standards
 
@@ -28,13 +30,13 @@ everyone, including administrators. File/folder opens use an in-page prompt wher
 supported; cancellation or an incorrect password leaves the folder and other thumbnails
 in place. Successful file opening continues to the requested file.
 
-In 1.7.156, an unlocked password-protected folder offers **Lock** in its item menu.
+From 1.7.156, an unlocked password-protected folder offers **Lock** in its item menu.
 It ends this sign-in's applicable unlocks without changing passwords or other sign-ins.
 For an own folder password, unrelated thumbnails remain visible. An inherited password
 belongs to an ancestor: relocking it also covers the other content using that password,
 so the affected listing clears previews and reloads through normal access checks.
 
-## No Delete — candidate 1.7.156
+## No Delete — delivered in 1.7.156
 
 Use an item's **…** or right-click menu and choose **No Delete protection…**.
 General Administrators may manage accessible items across organisations; Organisation
@@ -56,7 +58,7 @@ provider access, downloaded files, or actions outside FileStore2.
 
 ## Thumbnail controls
 
-In 1.7.156, **Thumbnails** and **Thumbnail size** are beside Recent / Pinned / Folder
+From 1.7.156, **Thumbnails** and **Thumbnail size** are beside Recent / Pinned / Folder
 activity, outside the upload drop-zone. The range is 80–400 px in 16 px steps, with
 192 px default and browser-remembered preferences. Completed images remain visible
 through tab switches while fresh checks run; a denial still removes protected content.
