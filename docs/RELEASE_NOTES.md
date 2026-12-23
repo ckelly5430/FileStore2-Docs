@@ -11,7 +11,9 @@ live acceptance, a performance guarantee or a software distribution.
 
 Disable Delete, Move and Cut for protected/mixed selections, including menus and drag/drop.
 Only confirmed non-redirected HTTP 204 move/copy responses count as success. Preserve
-Copy, Rename and fresh server security checks; no migration changes.
+Copy, Rename and fresh server security checks; no migration changes. Windows Release
+passed all 2,908 C# tests on an unchanged rerun after a concurrency-test failure;
+310 JavaScript tests and light/dark review also passed. Deployment is still pending.
 
 ## 1.7.156 — deployed, scoped runtime checks
 
