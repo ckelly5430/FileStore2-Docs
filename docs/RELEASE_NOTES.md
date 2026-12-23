@@ -12,6 +12,8 @@ live acceptance, a performance guarantee or a software distribution.
 80 px sizing and productivity-toolbar controls; audited folder Lock for this sign-in;
 selected-item deletion scope correction; item-specific No Delete management, move/delete
 and destructive-replacement enforcement, top-right icon/preview badge and a new policy migration.
+Windows Release build, all 2,908 C# tests and dependency/artifact checks passed.
+Production migration, deployment and browser acceptance are still pending.
 
 ## 1.7.149–1.7.155 — password workflows and icon clarity
 
