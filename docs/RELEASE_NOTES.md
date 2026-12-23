@@ -2,10 +2,48 @@
 
 [Documentation home](../README.md) · [Full recorded history back to 1.0.0](RELEASE_HISTORY.md)
 
-Documentation snapshot: **15 December 2026**. These notes summarise delivered product
-capabilities through **1.7.123**, without exposing internal deployment records. Availability
+Documentation snapshot: **23 December 2026**. These notes summarise delivered product
+capabilities through **1.7.155**, without exposing internal deployment records. Availability
 and administrator enablement vary by deployment. Release notes do not constitute complete
 live acceptance, a performance guarantee or a software distribution.
+
+## 1.7.156 — candidate, not deployed
+
+80 px sizing and productivity-toolbar controls; audited folder Lock for this sign-in;
+selected-item deletion scope correction; item-specific No Delete management, move/delete
+and destructive-replacement enforcement, top-right icon/preview badge and a new policy migration.
+
+## 1.7.149–1.7.155 — password workflows and icon clarity
+
+In-page Unlock and file/folder open prompts preserve the current page on cancellation
+or wrong passwords. Password-save diagnostics and friendly blocked-change messages
+avoid raw JSON and do not replay writes. Folder icon standards distinguish restrictions,
+locked/unlocked passwords and orange organisation roots. The 1.7.155 icon fixes were
+runtime-checked with sign-in/MFA and ordinary folder/file access.
+
+## 1.7.140–1.7.148 — preview and thumbnail delivery
+
+Reduced repeated heartbeat/metadata reads, creator attribution from retained application
+audit evidence, stable decoded images across tab switches, server-managed generation,
+retry/hover status handling, supported provider batch dependencies and cached delivery.
+No general throughput target is asserted by these release notes.
+
+## 1.7.124–1.7.139 — operational diagnostics and bounded provider work
+
+Operational password skips, search/audit diagnostics, provider request scheduling and
+metadata-read improvements; immediate provider health versus delayed other-application
+telemetry; cached names/verified Microsoft fallbacks and a General Administrator-only
+breakdown of requests receiving throttling. These identify recipients, not causal blame.
+
+## Current release checkpoint — 23 December 2026
+
+The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
+ordinary folder/file access and the corrected folder badge/organisation-root colours.
+**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
+a deletion parent-check correction and item-specific No Delete with an upper-right badge.
+No Delete requires its new database migration and completion of the release gates.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
+A version number or documentation date does not establish general performance acceptance.
 
 ## 1.7.123 — 14 December 2026
 

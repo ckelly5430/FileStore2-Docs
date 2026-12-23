@@ -5,6 +5,16 @@
 FileStore2 applies document access controls on the server. A link, button, browser
 preference, saved search or cached image does not create authority to use content.
 
+## Current release checkpoint — 23 December 2026
+
+The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
+ordinary folder/file access and the corrected folder badge/organisation-root colours.
+**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
+a deletion parent-check correction and item-specific No Delete with an upper-right badge.
+No Delete requires its new database migration and completion of the release gates.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
+A version number or documentation date does not establish general performance acceptance.
+
 ## Roles and document scope
 
 | Identity or role | Typical responsibility | Important boundary |
@@ -68,8 +78,8 @@ and right-click actions expose the available management/unlock workflows.
 - Sign-out, expiry, a new sign-in or a changed password invalidates applicable unlocks.
 - A successful unlock opens the requested item once remaining requirements are satisfied.
 
-A key badge identifies direct or inherited protection while retaining the original
-file/folder icon. The protected item can remain discoverable so a user can unlock it;
+A file key badge identifies direct or inherited password protection. Folder protection
+uses the shield/padlock icon standards in the current icon guide. The protected item can remain discoverable so a user can unlock it;
 that is different from disclosing the locked folder's descendants or contents.
 
 ### Verification, recovery and changes

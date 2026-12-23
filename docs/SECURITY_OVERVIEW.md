@@ -7,9 +7,19 @@ permissions, additional content protection and structured auditing. The controls
 at different points in a request; a successful sign-in does not grant unrestricted
 access to the document store.
 
-This guide describes delivered application controls through 1.7.123. Actual protection
+This guide describes delivered application controls through 1.7.155. Actual protection
 also depends on deployment configuration, operating procedures and independent provider
 permissions. It is not an independent penetration-test report or compliance certification.
+
+## Current release checkpoint — 23 December 2026
+
+The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
+ordinary folder/file access and the corrected folder badge/organisation-root colours.
+**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
+a deletion parent-check correction and item-specific No Delete with an upper-right badge.
+No Delete requires its new database migration and completion of the release gates.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
+A version number or documentation date does not establish general performance acceptance.
 
 ## Where the controls operate
 

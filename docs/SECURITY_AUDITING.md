@@ -8,8 +8,31 @@ access, account activity, document operations and sensitive changes. The audit i
 for accountability, support and investigation because it combines an event/outcome with
 identity, target, request and runtime context where available.
 
-This guide describes the delivered audit model and user interface through 1.7.123.
+This guide describes the delivered audit model and user interface through 1.7.155.
 It does not publish private audit data, deployment details or live incident evidence.
+
+## Provider throttling and candidate protection events
+
+Provider counters and the General Administrator-only request breakdown identify requests
+that received HTTP 429, their attributed account/action and recovery outcome. They do
+not prove who caused a shared provider limit. Other-application telemetry is delayed,
+can stop at an ingestion cap, and may use cached verified application-name fallbacks.
+Normal users do not receive the detailed account/action/correlation breakdown. These
+panels do not require debug logging. Retry success is not proof the whole user action completed.
+
+Candidate 1.7.156 adds audited folder relocking and No Delete setting/removal/denials.
+A denial may refer to a parent guard, rather than the user's selected deletion target.
+Correlate request/operation context before attributing intent or scope.
+
+## Current release checkpoint — 23 December 2026
+
+The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
+ordinary folder/file access and the corrected folder badge/organisation-root colours.
+**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
+a deletion parent-check correction and item-specific No Delete with an upper-right badge.
+No Delete requires its new database migration and completion of the release gates.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
+A version number or documentation date does not establish general performance acceptance.
 
 ## Who can review the full audit
 

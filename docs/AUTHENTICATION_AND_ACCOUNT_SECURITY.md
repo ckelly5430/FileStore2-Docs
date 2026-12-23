@@ -6,6 +6,16 @@ FileStore2 uses application-managed accounts and authenticated browser sessions.
 Microsoft identity/licence validation is a separate capability; it does not replace
 FileStore2 sign-in, MFA or document permissions.
 
+## Current release checkpoint — 23 December 2026
+
+The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
+ordinary folder/file access and the corrected folder badge/organisation-root colours.
+**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
+a deletion parent-check correction and item-specific No Delete with an upper-right badge.
+No Delete requires its new database migration and completion of the release gates.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
+A version number or documentation date does not establish general performance acceptance.
+
 ## Account credentials
 
 Users can sign in using their username or registered email address. Account identifiers

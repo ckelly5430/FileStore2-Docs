@@ -6,6 +6,24 @@ Previews are useful because users can inspect supported content without download
 launching every original. They also create processing, privacy and permission boundaries
 that must remain explicit. Preview support is not permission to edit or share a document.
 
+## Current thumbnail delivery and overlays
+
+Server-managed preparation, bounded retries and persistent encrypted/version-bound
+cached previews retain fresh permission/password/source checks. Switching tabs retains
+completed images; in-page unlock does not reload unrelated previews. Loading can still
+be affected by provider cooldowns and access verification. The candidate No Delete badge
+is a separate overlay which remains visible after preview loading and does not grant access.
+
+## Current release checkpoint — 23 December 2026
+
+The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
+ordinary folder/file access and the corrected folder badge/organisation-root colours.
+**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
+a deletion parent-check correction and item-specific No Delete with an upper-right badge.
+No Delete requires its new database migration and completion of the release gates.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
+A version number or documentation date does not establish general performance acceptance.
+
 ## Optional existing-PDF editing
 
 FileStore2 can edit supported existing top-level text and image objects in a PDF and save

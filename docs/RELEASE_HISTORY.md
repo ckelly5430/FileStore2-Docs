@@ -13,10 +13,28 @@ and gaps are not filled with invented releases or dates. Early milestones withou
 established standalone release date are shown as such. For current behaviour, use the
 current guides: later changes can supersede an earlier policy or workflow.
 
+## Current release checkpoint — 23 December 2026
+
+The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
+ordinary folder/file access and the corrected folder badge/organisation-root colours.
+**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
+a deletion parent-check correction and item-specific No Delete with an upper-right badge.
+No Delete requires its new database migration and completion of the release gates.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
+A version number or documentation date does not establish general performance acceptance.
+
 ## December 2026
 
 | Version | Recorded date | Main changes |
 | --- | --- | --- |
+| 1.7.156 | Candidate, 23 December | 80 px toolbar controls, folder Lock, deletion-scope correction and item-specific No Delete/badge; migration and controlled deployment remain pending. |
+| 1.7.154–1.7.155 | 23 December | Folder/root colours and badges; clearer open-green lock and unclipped shields. Scoped runtime icon checks confirmed. |
+| 1.7.151–1.7.153 | 23 December | Password-save Office verification, diagnostics and formatted blocked-change messages. |
+| 1.7.149–1.7.150 | 22 December | In-page Unlock and protected file/folder open prompts. |
+| 1.7.140–1.7.148 | 21–22 December | Preview heartbeat/creator attribution and thumbnail queue, stable images, retry/status/batch/cached-delivery corrections. |
+| 1.7.135–1.7.139 | 20–21 December | Search efficiency, clearer dates, application-name resolution/fallbacks, metadata efficiency and administrator throttled-request attribution. |
+| 1.7.127–1.7.134 | 17–18 December | Search/delete diagnostics, ancestry/read efficiency, service visibility, telemetry and scheduling. |
+| 1.7.124–1.7.126 | 15–17 December | Operational password skips and thumbnail optimisation groundwork; separate performance acceptance limits. |
 | 1.7.123 | 14 December | Bounded cached-thumbnail batches with fresh access/password/version checks; performance still requires deployment-specific verification. |
 | 1.7.122 | 14 December | Persistent encrypted/version-bound thumbnails and audited clear; successful unlock opens the requested content. |
 | 1.7.121 | 14 December | Configurable file/folder password policy, bounded save/navigation corrections, automatic PDF sandbox permission verification, larger/mobile thumbnails and current-list viewer navigation. |

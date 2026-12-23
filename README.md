@@ -43,6 +43,7 @@ human intent or a complete independent audit.
 - [Product overview and typical workflows](docs/OVERVIEW.md)
 - [Detailed feature catalogue](docs/FEATURES.md)
 - [User guide](docs/USER_GUIDE.md)
+- [Item icons and protection, including the 1.7.156 candidate](docs/ITEM_ICONS_AND_PROTECTION.md)
 - [Recent release notes](docs/RELEASE_NOTES.md)
 - [Recorded release history back to 1.0.0](docs/RELEASE_HISTORY.md)
 
@@ -57,7 +58,9 @@ human intent or a complete independent audit.
 
 ## Using this documentation
 
-Reviewed **15 December 2026**, describing delivered capabilities through **1.7.123**.
+Reviewed **23 December 2026**, describing delivered capabilities through **1.7.155**.
+The combined **1.7.156 candidate is not deployed**; its No Delete policy, badge, folder Lock
+and 80 px toolbar changes are documented separately from the live baseline.
 Features depend on the deployed version, account permissions, provider support and
 administrator configuration. Optional capabilities are not enabled simply because
 they appear in the documentation. Deployment-specific security and recovery evidence

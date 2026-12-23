@@ -7,6 +7,24 @@ FileStore2 provides controls that an organisation must configure, review and ope
 This guide describes responsibilities and practical checks; it is not a script to run
 against a live deployment or evidence that a particular environment is commissioned.
 
+## Candidate No Delete administration
+
+Manage No Delete only within the role and current access scope described in the
+[item protection guide](ITEM_ICONS_AND_PROTECTION.md). It is not inherited to children,
+not an encryption feature and not a substitute for provider permissions. There is no
+silent administrator bypass; removal is explicit and audited. Retain normal editing
+and same-identity saves. Review any concurrent-change message before submitting again.
+
+## Current release checkpoint — 23 December 2026
+
+The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
+ordinary folder/file access and the corrected folder badge/organisation-root colours.
+**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
+a deletion parent-check correction and item-specific No Delete with an upper-right badge.
+No Delete requires its new database migration and completion of the release gates.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
+A version number or documentation date does not establish general performance acceptance.
+
 ## Shared responsibilities
 
 | Area | Application controls | Deployment/organisation responsibilities |

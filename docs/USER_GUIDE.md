@@ -8,6 +8,16 @@ Available actions depend on your role, document permissions, administrator setti
 and the type of file. The **Help & Guidance** page inside your deployment describes
 its available controls.
 
+## Current release checkpoint — 23 December 2026
+
+The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
+ordinary folder/file access and the corrected folder badge/organisation-root colours.
+**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
+a deletion parent-check correction and item-specific No Delete with an upper-right badge.
+No Delete requires its new database migration and completion of the release gates.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
+A version number or documentation date does not establish general performance acceptance.
+
 ## Contents
 
 - [Sign in and secure your account](#sign-in-and-secure-your-account)
@@ -334,8 +344,8 @@ security concerns using the [audit guide](SECURITY_AUDITING.md).
 
 ## Unlock protected files and folders
 
-A small key badge beside the original icon identifies direct or inherited password
-protection. It remains visible after unlocking, because the protection still exists.
+A small file key badge identifies direct or inherited password protection. Folder
+icons use the lower shield/padlock standards in the current icon guide. It remains visible after unlocking, because the protection still exists.
 
 1. Open the protected item or choose **Unlock…** where offered.
 2. Enter its file/folder access password; this is distinct from your login password.

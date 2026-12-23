@@ -2,9 +2,31 @@
 
 [Documentation home](../README.md) · [Product overview](OVERVIEW.md)
 
-This catalogue describes delivered capabilities through 1.7.123. An operation may require
+This catalogue describes delivered capabilities through 1.7.155. An operation may require
 specific permissions, administrator enablement, Microsoft eligibility or a supported file
 structure. The in-app Help describes the controls available in the deployed version.
+
+## Changes since the previous public snapshot
+
+- Readable folder icons: orange roots, orange/red protected roots, lower-left shield,
+  closed-gold/open-green password padlocks; creator/restriction actors are separate
+  where recorded, with an explicit historical fallback instead of inferred identities.
+- Search auditing and diagnostics, request scheduling, restricted account visibility
+  for throttled-request details and delayed other-application telemetry/name resolution.
+- Server-managed thumbnail preparation, stable completed images, cached-delivery
+  improvements and in-page file/folder password prompts. Performance remains deployment-specific.
+- Candidate 1.7.156 adds the 80 px toolbar control, folder Lock, deletion-scope correction
+  and scoped item-specific No Delete/badge. See the icon/protection guide; these are not yet deployed.
+
+## Current release checkpoint — 23 December 2026
+
+The deployed baseline is **1.7.155**. Its scoped runtime checks cover sign-in/MFA,
+ordinary folder/file access and the corrected folder badge/organisation-root colours.
+**1.7.156 is a candidate, not deployed**: it adds 80 px/toolbar controls, folder Lock,
+a deletion parent-check correction and item-specific No Delete with an upper-right badge.
+No Delete requires its new database migration and completion of the release gates.
+See [item icons and protection](ITEM_ICONS_AND_PROTECTION.md) for the candidate's exact scope.
+A version number or documentation date does not establish general performance acceptance.
 
 ## Navigation, discovery and organisation
 
